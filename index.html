@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Pokedex</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="title"> Rob's Pokedex </h1>
+            <p class="subtitle">Gotta catch 'em all!</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="pokemon-search" 
+                    class="search-input"
+                    placeholder="Enter Pokemon name (e.g., pikachu)"
+                >
+                <button id="search-button" class="search-btn">Search</button>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section">
+            <div id="pokemon-display" class="pokemon-display">
+                <div class="welcome-message">
+                    <p>Welcome to the Pokedex!</p>
+                    <p>Search for any Pokemon above to get started.</p>
+                    <small>Try: pikachu, charizard, bulbasaur, squirtle</small>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- JavaScript will go here later -->
+    <script src="pokedex.js"></script>
+</body>
+</html>
